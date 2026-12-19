@@ -1,0 +1,6 @@
+{
+  "name": "AsturaChat",
+  "description": "AsturaChat — Connect • Chat • Share. Luxury global messaging, encrypted chats, communities, status updates, and real-time voice & video calling.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
